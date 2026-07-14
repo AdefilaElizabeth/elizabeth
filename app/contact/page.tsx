@@ -211,11 +211,11 @@ export default function Contact() {
                   <div className="flex flex-col gap-3 text-xs text-[#5F6368] font-sans font-light">
                     <div className="flex items-center gap-2">
                       <Mail className="size-3.5 text-[#C8A45C]" />
-                      <span>elizabeth@visibilityarchitect.com</span>
+                      <span>elizabethadefila51@gmail.com</span>
                     </div>
                     <div className="flex items-center gap-2">
                       <MapPin className="size-3.5 text-[#C8A45C]" />
-                      <span>London, United Kingdom / Worldwide Advisor</span>
+                      <span>Akure, Ondo State, Nigeria.</span>
                     </div>
                   </div>
                 </div>

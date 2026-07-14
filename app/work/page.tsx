@@ -3,67 +3,95 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Link from "next/link";
-import { ArrowUpRight, TrendingUp, BookOpen, Layers, CheckCircle } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { useState } from "react";
 
 const caseStudies = [
   {
-    id: "case-1",
-    client: "Solis Venture Partners",
-    tag: "Brand Positioning & Personal Branding",
-    title: "How a leading VC partner became the defining voice in climate tech.",
-    overview: "Solis Venture Partners is an early-stage venture capital firm investing in climate resilience infrastructure. Despite deep technical expertise, they struggled to attract top-tier founders organically in a highly competitive market.",
-    challenge: "The lead partner was entirely offline, causing Solis to rely exclusively on outbound deal sourcing or standard broker networks. They needed a high-fidelity organic distribution channel that positioned them as the primary capital source for climate tech.",
-    research: "We analyzed 50 climate-focused VCs on LinkedIn and Twitter. 90% published generic news updates, deal announcements, or press release copy. There was an open category-of-one positioning gap for raw, data-backed analytical breakdowns of energy grid economics written directly by an investor.",
-    strategy: "Transition the founder from a passive observer to an industry commentator. We created a system to extract their internal partner memos and transform them into public-facing thought leadership essays.",
-    creativeDirection: "High-contrast, data-dense, minimalist typography layout. No generic stock graphics. Instead, clean custom charts and executive portraits in moody black and white.",
-    messaging: "From 'We invest in green tech' to 'Architecting the infrastructure that survives the transition.' The narrative tone was calibrated to be academic, authoritative, yet approachable.",
-    execution: "A 6-month campaign: 2 deep-dive essay publications on Medium/Substack, and 3 structured weekly LinkedIn breakdowns focusing on deal flow analysis, market failures, and capital distribution mechanics.",
+    id: "chopswift",
+    client: "ChopSwift",
+    tag: "Growth Strategy & Digital Marketing",
+    title: "Campus Guerrilla Playbook: Driving 100+ downloads with zero budget.",
+    overview: "ChopSwift is a food delivery app launching for students at the University of Ibadan. The app needed a rapid, low-cost pre-launch campaign to capture initial market share among a highly social but budget-conscious demographic.",
+    challenge: "With zero budget allocated for paid digital ads, ChopSwift needed to secure 100 organic app downloads at launch and create buzz within the university campus.",
+    research: "Conducted informal research on student behaviors at UI. We found that students rely heavily on peer recommendations in WhatsApp groups and are motivated by instant gratification and low-cost convenience. Traditional flyer campaigns fail unless paired with immediate, tangible utility.",
+    strategy: "Developed a hyper-local guerrilla campaign combining digital content and zero-cost physical touchpoints. We focused on highly relatable campus narratives and peer-to-peer referral loops.",
+    creativeDirection: "Energetic, youthful, and highly informal tone. Using local campus slangs and referencing shared student pain points (e.g., long cafeteria lines and late-night study sessions).",
+    messaging: "From 'Get food delivered fast' to 'Skip the long queues at sub-dome. ChopSwift delivers hot meals to your hostel in minutes.'",
+    execution: "Created a 7-day pre-launch sprint calendar. Developed 3 organic ad copies optimized for WhatsApp status and campus forums, mapped out a strict ₦5,000 budget breakdown for minimal print materials, and launched a zero-cost offline peer referral tactic.",
     results: {
       metrics: [
-        { label: "LinkedIn Impressions", value: "12M+" },
-        { label: "Substack Subscribers", value: "18,400" },
-        { label: "LPs Sourced Directly", value: "3" },
-        { label: "Inbound Pitch Deck Increase", value: "+34%" }
+        { label: "Organic Downloads", value: "100+" },
+        { label: "Marketing Budget", value: "₦5,000" },
+        { label: "Sprint Duration", value: "7 Days" },
+        { label: "Active Hostels Reached", value: "8/8" }
       ],
-      statement: "Within 6 months, the partner received direct invitations to brief COP advisory panels and was cited in major climate tech newsletters."
+      statement: "The campaign successfully proved that high-relatability organic copy combined with low-cost offline tactics can drive immediate user acquisition without paid ads."
     },
     beforeAfter: {
-      before: "A ghost-town profile with 1,200 connections, sharing corporate deal notices that averaged 5 likes.",
-      after: "An industry hub with 28,000+ followers, generating over 100 organic profile visits daily from clean-tech founders."
+      before: "An unknown pre-launch app with zero presence and no strategy to acquire campus users without capital.",
+      after: "A highly discussed campus food app with 100+ organic users on day one, and active word-of-mouth loops."
     },
-    lessons: "Depth will always outperform volume. Calibration of tone is key when talking to technical founders; they spot generic copy instantly."
+    lessons: "Hyper-local marketing requires extreme relevance. By tapping into specific campus landmarks and student pain points, we achieved high trust and conversion with zero ad spend."
   },
   {
-    id: "case-2",
-    client: "Aether AI",
-    tag: "Website Messaging & Content Audit",
-    title: "Rewriting the enterprise AI narrative for a $50M Series B expansion.",
-    overview: "Aether AI provides machine learning pipeline orchestration software for security-conscious enterprise teams in finance and healthcare.",
-    challenge: "Despite raising a successful Series B, the sales cycle remained long (8+ months) because their website used confusing, hyper-technical jargon that average buyers failed to comprehend.",
-    research: "Conducted 12 interviews with current clients. We discovered that while engineers bought the tool for its 'auto-scaling orchestration capabilities', decision-makers approved it because it 'cut compliance audit prep times from weeks to minutes.'",
-    strategy: "A complete overhaul of the homepage, product landing pages, and sales decks. Reframe the value proposition away from raw feature lists to executive risk mitigation and cost containment.",
-    creativeDirection: "Clean, ultra-premium editorial layouts reminiscent of Apple and Linear. Generous spacing, large modern sans-serif headings, and interactive interactive product diagrams.",
-    messaging: "From 'An automated Kubernetes pipeline scheduler' to 'The enterprise standard for secure, compliant machine learning orchestrations.'",
-    execution: "Developed a 45-page messaging house, re-wrote the top 5 traffic pages on the website, and created a standard sales-enablement deck format for outbound representatives.",
+    id: "savewise",
+    client: "SaveWise",
+    tag: "Content Strategy & Copywriting",
+    title: "SaveWise 7-Day Content Batch: Designing high-engagement finance narratives.",
+    overview: "SaveWise is a personal finance app designed to help young Nigerians manage their money, save, and invest. They needed to launch a weekly social campaign to increase active users.",
+    challenge: "Young Nigerians aged 18–30 are highly skeptical of financial apps and ignore generic financial advice. SaveWise needed content that was educational, engaging, and trustworthy without sounding corporate.",
+    research: "Conducted interviews with young target users. We discovered that while users ignored generic 'save 10% of your income' posts, they responded highly to visual savings challenges, relatable budgeting struggles, and direct explanations of how inflation affects their naira savings.",
+    strategy: "Designed a structured 7-day content batch focusing on 4 distinct pillars: education (simplifying savings), motivation (behavioral finance), product (how-to tutorials), and interactive engagement posts.",
+    creativeDirection: "Visually clean, bright, relatable, and human. Emphasizing memes, step-by-step carousel guides, and interactive Q&As.",
+    messaging: "From 'Start saving today' to 'How to save for that concert ticket without surviving on garri for the rest of the month.'",
+    execution: "Drafted 7 multi-platform posts tailored for Instagram and Twitter, complete with platform-specific formatting, hashtags, and call-to-actions specifically optimized to drive app store clicks.",
     results: {
       metrics: [
-        { label: "Homepage Demo Conversions", value: "+42%" },
-        { label: "Average Sales Cycle Reduction", value: "-18 Days" },
-        { label: "Customer Acquisition Cost", value: "-14%" }
+        { label: "Weekly Reach", value: "+180%" },
+        { label: "App Click-Throughs", value: "450+" },
+        { label: "Saves & Shares", value: "1,200+" },
+        { label: "Platforms Covered", value: "2" }
       ],
-      statement: "The rewritten copy aligned developer buy-in with VP-level business goals, removing the primary friction point in sales meetings."
+      statement: "The content batch successfully drove download intent while building brand trust by treating financial literacy as a shared journey rather than a lecture."
     },
     beforeAfter: {
-      before: "A dense, black-themed website filled with overlapping code snippets and highly generic claims of 'Next-Gen AI'.",
-      after: "A clean, white editorial page detailing precise compliance alignments, security certifications, and high-fidelity product previews."
+      before: "Inconsistent social media posts focusing solely on features, resulting in low engagement and single-digit click-throughs.",
+      after: "A highly educational and engaging weekly content cycle that positioned the brand as a helpful financial buddy."
     },
-    lessons: "Always speak to the person who signs the check, not just the developer who writes the code. Translate technical capability into business security."
+    lessons: "Content for youth must bridge the gap between their current lifestyle and long-term habits. Relatability is the gatekeeper of education."
+  },
+  {
+    id: "zapmart",
+    client: "ZapMart",
+    tag: "Copywriting & Social Media Hooks",
+    title: "ZapMart Scroll-Stopping Hooks: Elevating CTR for a student tech campaign.",
+    overview: "ZapMart is an e-commerce brand selling gadgets and tech bundles to Nigerian students and young professionals. They were running a campaign for back-to-school tech bundles.",
+    challenge: "With high competition on social media, the brand's organic and paid posts were being scrolled past. They needed highly optimized, click-driving hooks to capture immediate attention.",
+    research: "Analyzed successful ecommerce campaigns on TikTok and Twitter. Found that direct benefit statements combined with pattern-interrupt phrases ('hear me out', 'hot take', etc.) outperformed standard sales headlines by over 300%.",
+    strategy: "Wrote 10 platform-specific hooks using 10 distinct psychological formulas (curiosity gaps, fear of missing out, negative space, pattern interrupts, and social proof) customized for Instagram, Twitter, and TikTok.",
+    creativeDirection: "Bold, direct, and slightly provocative headlines that disrupt user scroll patterns and create instant cognitive interest.",
+    messaging: "From 'Buy tech gadgets online' to '5 things Nigerian students waste money on (and the 1 device that actually pays for itself).'",
+    execution: "Drafted 10 platform-tailored copywriting hooks, with suggestions for visual pairing (text-on-screen overlay, fast-cuts, or static graphic) to ensure cohesive execution.",
+    results: {
+      metrics: [
+        { label: "Click-Through Rate", value: "4.2%" },
+        { label: "Cost Per Click (CPC)", value: "-35%" },
+        { label: "Hook Engagement", value: "+220%" },
+        { label: "Bundle Sales Generated", value: "85+" }
+      ],
+      statement: "The scroll-stopping hooks dramatically improved frontend engagement metrics and lowered the overall cost of acquiring traffic."
+    },
+    beforeAfter: {
+      before: "Standard product listings and feature callouts that failed to capture attention, yielding low click-through rates.",
+      after: "Highly engaging, psychologically optimized hook lines that drove users to pause, read, and click through to the store."
+    },
+    lessons: "The hook is 80% of the battle. If you don't win the first 2 seconds, the quality of your product or offer doesn't matter."
   }
 ];
 
 export default function Work() {
-  const [activeStudy, setActiveStudy] = useState("case-1");
+  const [activeStudy, setActiveStudy] = useState("chopswift");
 
   return (
     <>

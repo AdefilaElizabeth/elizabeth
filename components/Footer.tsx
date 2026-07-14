@@ -71,9 +71,20 @@ export default function Footer() {
               Connect
             </span>
             <ul className="flex flex-col gap-2.5 mb-4">
+               <li>
+                <a
+                  href="https://wa.me/2348141540028"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-sm text-[#5F6368] hover:text-[#C46B48] transition-colors duration-300"
+                >
+                  WhatsApp <ArrowUpRight className="size-3" />
+                </a>
+              </li>
+              
               <li>
                 <a
-                  href="https://linkedin.com"
+                  href="https://www.linkedin.com/in/elizabeth-adefila-0ba462238/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 text-sm text-[#5F6368] hover:text-[#C46B48] transition-colors duration-300"
@@ -81,6 +92,7 @@ export default function Footer() {
                   LinkedIn <ArrowUpRight className="size-3" />
                 </a>
               </li>
+             
               <li>
                 <a
                   href="https://medium.com"

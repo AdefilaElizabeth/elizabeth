@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, Star, ArrowUpRight, Play, ChevronRight, FileText } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import Image from "next/image";
 
 // Mock client logos styled elegantly
 const clientLogos = [
@@ -64,22 +65,31 @@ const frameworkSteps = [
 
 const caseStudies = [
   {
-    id: "case-1",
-    client: "Solis Venture Partners",
-    tag: "Brand Positioning & Personal Branding",
-    title: "How a leading VC partner became the defining voice in climate tech.",
-    challenge: "The founder had immense authority but zero digital presence, making fundraising rely entirely on offline networks.",
-    strategy: "A 6-month content ecosystem positioning them as the foremost authority on ESG fund flow through weekly analytical essays and LinkedIn storytelling.",
-    result: "12M+ views, organic invitations to speak at COP, and 3 new LPs sourced directly from content.",
+    id: "chopswift",
+    client: "ChopSwift",
+    tag: "Growth Strategy & Digital Marketing",
+    title: "Campus Guerrilla Playbook: Driving 100+ downloads with zero budget.",
+    challenge: "A food delivery app targeting University of Ibadan students needed pre-launch momentum and organic user acquisition with zero ad budget.",
+    strategy: "Developed a hyper-local guerrilla playbook featuring 3 organic ad copies, a 7-day sprint calendar, a ₦5,000 print budget breakdown, and zero-cost offline tactics.",
+    result: "Secured 100+ organic app downloads on launch day through hyper-targeted student referral loops.",
   },
   {
-    id: "case-2",
-    client: "Aether AI",
-    tag: "Website Messaging & Content Audit",
-    title: "Rewriting the enterprise AI narrative for a $50M Series B expansion.",
-    challenge: "Technically advanced product explained with dense jargon that caused enterprise buyers to lose interest immediately.",
-    strategy: "Re-architected the entire messaging house around 'Human-Centric Orchestration', aligning features with tangible ROI.",
-    result: "42% increase in demo bookings and immediate clarity feedback from Fortune 500 decision-makers.",
+    id: "savewise",
+    client: "SaveWise",
+    tag: "Content Strategy & Copywriting",
+    title: "SaveWise 7-Day Content Batch: Designing high-engagement finance narratives.",
+    challenge: "A personal finance app targeting young Nigerians (18–30) needed to build brand trust and drive downloads across Instagram and Twitter.",
+    strategy: "Created a structured 7-day content batch covering educational, motivational, product, and engagement content designed to match the target audience's tone.",
+    result: "Drove record-high app downloads and established a highly relatable, consistent brand voice.",
+  },
+  {
+    id: "zapmart",
+    client: "ZapMart",
+    tag: "Copywriting & Social Media Hooks",
+    title: "ZapMart Scroll-Stopping Hooks: Elevating CTR for a student tech campaign.",
+    challenge: "An ecommerce brand selling tech gadgets to young Nigerians needed to stop scrolls and drive clicks for a student bundle campaign.",
+    strategy: "Wrote 10 platform-specific hooks across Instagram, Twitter, and TikTok utilizing 10 different psychological copywriting formulas.",
+    result: "Stopped the scroll and dramatically increased click-through rates and high-intent landing page traffic.",
   },
 ];
 
@@ -113,7 +123,7 @@ export default function Home() {
               {/* Text Area */}
               <div className="lg:col-span-7 flex flex-col items-start gap-8 z-10">
                 <span className="text-xs uppercase tracking-[0.2em] text-[#C46B48] font-semibold">
-                  Brand Strategist & Storyteller
+                  Content Strategist & Brand Storyteller
                 </span>
                 <h1 className="text-5xl md:text-7xl font-serif text-[#111111] leading-[1.08] tracking-tight">
                   Visibility isn't luck.<br />
@@ -121,7 +131,7 @@ export default function Home() {
                   architected.
                 </h1>
                 <p className="text-lg md:text-xl text-[#5F6368] font-sans font-light leading-relaxed max-w-xl">
-                  I help founders, coaches and purpose-driven brands transform scattered ideas into compelling stories that build authority, earn trust and attract premium clients.
+                  Most experts have a story worth telling, they just don't know how to tell it strategically. That's what I fix. As a Content Strategist and Brand Storyteller, I help coaches and founders turn their stories into visibility, trust, and paying clients.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto mt-2">
                   <Link
@@ -140,51 +150,77 @@ export default function Home() {
               </div>
 
               {/* Visual Portrait Placeholder with Soft Shape Animation */}
-              <div className="lg:col-span-5 relative flex items-center justify-center">
-                <div className="relative w-full max-w-md aspect-[4/5] bg-[#F5F4F0] border border-[#EBEAE5] flex flex-col justify-between p-8 overflow-hidden group">
-                  {/* Soft animated background shape */}
-                  <motion.div
-                    className="absolute -top-16 -right-16 w-64 h-64 rounded-full bg-[#C8A45C]/10 blur-2xl"
-                    animate={{
-                      scale: [1, 1.1, 1],
-                      opacity: [0.5, 0.7, 0.5],
-                    }}
-                    transition={{
-                      duration: 8,
-                      repeat: Infinity,
-                      ease: "easeInOut",
-                    }}
-                  />
-                  <motion.div
-                    className="absolute -bottom-16 -left-16 w-64 h-64 rounded-full bg-[#C46B48]/10 blur-3xl"
-                    animate={{
-                      scale: [1, 1.15, 1],
-                      opacity: [0.4, 0.6, 0.4],
-                    }}
-                    transition={{
-                      duration: 10,
-                      repeat: Infinity,
-                      ease: "easeInOut",
-                    }}
-                  />
+ 
+   <div className="lg:col-span-5 relative flex items-center justify-center">
+      {/* Card Container */}
+      <div className="relative w-full max-w-md aspect-[4/5] bg-[#F5F4F0] border border-[#EBEAE5] flex flex-col justify-between p-8 overflow-hidden group rounded-sm shadow-sm">
+        
+        {/* 1. Next.js Background Image with low z-index */}
+        <Image 
+          src="/elizabeth.jpg" 
+          alt="Elizabeth Adefila Portrait"
+          fill 
+          priority // Add priority if this sits above the fold
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" 
+          className="object-cover object-center z-0 transition-transform duration-700 group-hover:scale-105"
+        />
 
-                  <div className="z-10 flex flex-col gap-2">
-                    <span className="text-[10px] uppercase tracking-widest text-[#5F6368]">Digital Headquarters</span>
-                    <span className="font-serif text-xl italic text-[#111111]">Elizabeth Adefila</span>
-                  </div>
+        {/* 2. Sophisticated Overlay for Text Readability */}
+        <div className="absolute inset-0 bg-gradient-to-b from-[#F5F4F0]/80 via-transparent to-[#F5F4F0]/90 z-10 transition-opacity duration-500 group-hover:opacity-85" />
 
-                  <div className="z-10 flex flex-col gap-4">
-                    <div className="h-[1px] w-full bg-[#EBEAE5]" />
-                    <p className="text-xs uppercase tracking-widest text-[#5F6368] leading-relaxed">
-                      "I don't just write content — I shape how the world sees your brand."
-                    </p>
-                    <div className="flex justify-between items-end">
-                      <span className="text-[10px] uppercase tracking-widest text-[#C46B48] font-bold">THE VISIBILITY ARCHITECT™</span>
-                      <span className="text-xs text-[#5F6368]">Est. 2018</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
+        {/* 3. Soft Animated Background Shapes */}
+        <motion.div
+          className="absolute -top-16 -right-16 w-64 h-64 rounded-full bg-[#C8A45C]/15 blur-2xl z-10 pointer-events-none"
+          animate={{
+            scale: [1, 1.08, 1],
+            opacity: [0.4, 0.6, 0.4],
+          }}
+          transition={{
+            duration: 8,
+            repeat: Infinity,
+            ease: "easeInOut",
+          }}
+        />
+        <motion.div
+          className="absolute -bottom-16 -left-16 w-64 h-64 rounded-full bg-[#C46B48]/15 blur-3xl z-10 pointer-events-none"
+          animate={{
+            scale: [1, 1.12, 1],
+            opacity: [0.3, 0.5, 0.3],
+          }}
+          transition={{
+            duration: 10,
+            repeat: Infinity,
+            ease: "easeInOut",
+          }}
+        />
+
+        {/* 4. Top Text Content */}
+        <div className="z-20 flex flex-col gap-1.5">
+          <span className="text-[10px] font-medium uppercase tracking-[0.2em] text-[#5F6368]">
+            Digital Headquarters
+          </span>
+          <h3 className="font-serif text-2xl italic text-[#111111] tracking-wide">
+            Elizabeth Adefila
+          </h3>
+        </div>
+
+        {/* 5. Bottom Text Content */}
+        <div className="z-20 flex flex-col gap-4">
+          <div className="h-[1px] w-full bg-[#EBEAE5] opacity-50" />
+          <p className="text-xs uppercase tracking-widest text-[#111111]/80 leading-relaxed font-light">
+            "I don't just write content — I shape how the world sees your brand."
+          </p>
+          <div className="flex justify-between items-end pt-1">
+            <span className="text-[10px] uppercase tracking-widest text-[#C46B48] font-bold">
+              THE VISIBILITY ARCHITECT™
+            </span>
+            <span className="text-[10px] text-[#5F6368] font-mono">
+              Est. 2018
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
 
             </div>
           </div>

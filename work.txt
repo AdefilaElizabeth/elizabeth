@@ -1,0 +1,55 @@
+const caseStudies = [
+  {
+    id: "case-1",
+    client: "Solis Venture Partners",
+    tag: "Brand Positioning & Personal Branding",
+    title: "How a leading VC partner became the defining voice in climate tech.",
+    overview: "Solis Venture Partners is an early-stage venture capital firm investing in climate resilience infrastructure. Despite deep technical expertise, they struggled to attract top-tier founders organically in a highly competitive market.",
+    challenge: "The lead partner was entirely offline, causing Solis to rely exclusively on outbound deal sourcing or standard broker networks. They needed a high-fidelity organic distribution channel that positioned them as the primary capital source for climate tech.",
+    research: "We analyzed 50 climate-focused VCs on LinkedIn and Twitter. 90% published generic news updates, deal announcements, or press release copy. There was an open category-of-one positioning gap for raw, data-backed analytical breakdowns of energy grid economics written directly by an investor.",
+    strategy: "Transition the founder from a passive observer to an industry commentator. We created a system to extract their internal partner memos and transform them into public-facing thought leadership essays.",
+    creativeDirection: "High-contrast, data-dense, minimalist typography layout. No generic stock graphics. Instead, clean custom charts and executive portraits in moody black and white.",
+    messaging: "From 'We invest in green tech' to 'Architecting the infrastructure that survives the transition.' The narrative tone was calibrated to be academic, authoritative, yet approachable.",
+    execution: "A 6-month campaign: 2 deep-dive essay publications on Medium/Substack, and 3 structured weekly LinkedIn breakdowns focusing on deal flow analysis, market failures, and capital distribution mechanics.",
+    results: {
+      metrics: [
+        { label: "LinkedIn Impressions", value: "12M+" },
+        { label: "Substack Subscribers", value: "18,400" },
+        { label: "LPs Sourced Directly", value: "3" },
+        { label: "Inbound Pitch Deck Increase", value: "+34%" }
+      ],
+      statement: "Within 6 months, the partner received direct invitations to brief COP advisory panels and was cited in major climate tech newsletters."
+    },
+    beforeAfter: {
+      before: "A ghost-town profile with 1,200 connections, sharing corporate deal notices that averaged 5 likes.",
+      after: "An industry hub with 28,000+ followers, generating over 100 organic profile visits daily from clean-tech founders."
+    },
+    lessons: "Depth will always outperform volume. Calibration of tone is key when talking to technical founders; they spot generic copy instantly."
+  },
+  {
+    id: "case-2",
+    client: "Aether AI",
+    tag: "Website Messaging & Content Audit",
+    title: "Rewriting the enterprise AI narrative for a $50M Series B expansion.",
+    overview: "Aether AI provides machine learning pipeline orchestration software for security-conscious enterprise teams in finance and healthcare.",
+    challenge: "Despite raising a successful Series B, the sales cycle remained long (8+ months) because their website used confusing, hyper-technical jargon that average buyers failed to comprehend.",
+    research: "Conducted 12 interviews with current clients. We discovered that while engineers bought the tool for its 'auto-scaling orchestration capabilities', decision-makers approved it because it 'cut compliance audit prep times from weeks to minutes.'",
+    strategy: "A complete overhaul of the homepage, product landing pages, and sales decks. Reframe the value proposition away from raw feature lists to executive risk mitigation and cost containment.",
+    creativeDirection: "Clean, ultra-premium editorial layouts reminiscent of Apple and Linear. Generous spacing, large modern sans-serif headings, and interactive interactive product diagrams.",
+    messaging: "From 'An automated Kubernetes pipeline scheduler' to 'The enterprise standard for secure, compliant machine learning orchestrations.'",
+    execution: "Developed a 45-page messaging house, re-wrote the top 5 traffic pages on the website, and created a standard sales-enablement deck format for outbound representatives.",
+    results: {
+      metrics: [
+        { label: "Homepage Demo Conversions", value: "+42%" },
+        { label: "Average Sales Cycle Reduction", value: "-18 Days" },
+        { label: "Customer Acquisition Cost", value: "-14%" }
+      ],
+      statement: "The rewritten copy aligned developer buy-in with VP-level business goals, removing the primary friction point in sales meetings."
+    },
+    beforeAfter: {
+      before: "A dense, black-themed website filled with overlapping code snippets and highly generic claims of 'Next-Gen AI'.",
+      after: "A clean, white editorial page detailing precise compliance alignments, security certifications, and high-fidelity product previews."
+    },
+    lessons: "Always speak to the person who signs the check, not just the developer who writes the code. Translate technical capability into business security."
+  }
+];

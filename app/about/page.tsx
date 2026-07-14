@@ -36,6 +36,36 @@ const manifestoStatements = [
   "I believe content should build trust before asking for attention.",
 ];
 
+const strategicSkills = [
+  "Content Strategy",
+  "Brand Storytelling",
+  "Personal Branding",
+  "LinkedIn Strategy",
+  "Newsletter Writing",
+  "Messaging & Positioning"
+];
+
+const technicalProficiency = [
+  "Canva",
+  "Google Docs & Microsoft Word",
+  "Notion",
+  "ChatGPT & AI Writing Tools",
+  "Grammarly",
+  "Google Analytics (Basic)",
+  "SEO Fundamentals"
+];
+
+const professionalStrengths = [
+  "Strategic Thinking",
+  "Audience Research",
+  "Storytelling",
+  "Content Planning",
+  "Communication",
+  "Collaboration",
+  "Project Management",
+  "Client Relationship Management"
+];
+
 export default function About() {
   return (
     <>
@@ -58,22 +88,22 @@ export default function About() {
               <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
                 <div className="md:col-span-8 flex flex-col gap-6 text-base text-[#5F6368] font-light leading-relaxed font-sans">
                   <p>
-                    We live in an era of hyper-commoditization. Traditional sales tactics are met with skepticism, and algorithmic hacks expire in a matter of weeks. In this landscape, true visibility isn't about shouting louder; it's about being heard clearly.
+                    Hi, I'm <strong>Elizabeth Adefila</strong>. Most experts have a story worth telling, they just don't know how to tell it strategically. That's what I fix.
                   </p>
                   <p>
-                    As <strong>The Visibility Architect</strong>, I operate at the intersection of brand strategy, narrative design, and executive communication. I've spent the last decade studying why some voices command rooms while others fade into corporate background noise.
+                    As a <strong>Content Strategist and Brand Storyteller</strong> (also known as The Visibility Architect), I help coaches and founders turn their stories into visibility, trust, and paying clients.
                   </p>
                   
                   {/* Pull Quote */}
                   <blockquote className="my-8 border-l-2 border-[#C46B48] pl-6 font-serif text-xl italic text-[#111111]">
-                    "Visibility is not the prize of the loudest; it is the natural consequence of the clearest."
+                    "I believe every brand has a story worth telling. My job is to help you tell yours with clarity and strategy, so it becomes the reason people remember, trust, and choose you."
                   </blockquote>
 
                   <p>
-                    Many believe that posting frequently on social media is the recipe for brand building. I disagree. Social spamming erodes trust. What builds trust is strategic authority—a carefully designed system of thought leadership that turns your hard-won insights into high-value intellectual assets.
+                    Traditional marketing tactics often focus on shouting louder. I focus on speaking clearer. True authority is not about social media volume; it's about strategic positioning that turns your unique expertise into an undeniable asset.
                   </p>
                   <p>
-                    Whether advising venture partners seeking to attract elite deal flow, or enterprise executives carving out their next pivot, my framework is simple: excavate the unique human story, structure it into a scalable content architecture, and communicate it with absolute authority.
+                    By architecting clear, story-driven content systems, we build authentic digital presence that establishes immediate credibility and converts audience attention into high-value relationships.
                   </p>
                 </div>
                 
@@ -117,6 +147,64 @@ export default function About() {
                     </h3>
                   </div>
                 ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* SKILLS AND EXPERTISE */}
+        <section className="py-24 md:py-32 bg-[#FCFBF8] border-b border-[#EBEAE5]">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="max-w-4xl mx-auto">
+              <span className="text-xs uppercase tracking-[0.2em] text-[#C46B48] font-semibold block mb-12">
+                Skills & Expertise
+              </span>
+              
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+                {/* Strategic Skills */}
+                <div className="flex flex-col gap-6">
+                  <h3 className="font-serif text-2xl text-[#111111] border-b border-[#EBEAE5] pb-4">
+                    Strategic Skills
+                  </h3>
+                  <ul className="flex flex-col gap-3 font-sans text-sm text-[#5F6368] font-light">
+                    {strategicSkills.map((skill) => (
+                      <li key={skill} className="flex items-center gap-2">
+                        <span className="size-1.5 bg-[#C46B48] rounded-full shrink-0" />
+                        {skill}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                {/* Technical Proficiency */}
+                <div className="flex flex-col gap-6">
+                  <h3 className="font-serif text-2xl text-[#111111] border-b border-[#EBEAE5] pb-4">
+                    Technical Proficiency
+                  </h3>
+                  <ul className="flex flex-col gap-3 font-sans text-sm text-[#5F6368] font-light">
+                    {technicalProficiency.map((skill) => (
+                      <li key={skill} className="flex items-center gap-2">
+                        <span className="size-1.5 bg-[#C8A45C] rounded-full shrink-0" />
+                        {skill}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                {/* Professional Strengths */}
+                <div className="flex flex-col gap-6">
+                  <h3 className="font-serif text-2xl text-[#111111] border-b border-[#EBEAE5] pb-4">
+                    Professional Strengths
+                  </h3>
+                  <ul className="flex flex-col gap-3 font-sans text-sm text-[#5F6368] font-light">
+                    {professionalStrengths.map((skill) => (
+                      <li key={skill} className="flex items-center gap-2">
+                        <span className="size-1.5 bg-[#111111] rounded-full shrink-0" />
+                        {skill}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
             </div>
           </div>

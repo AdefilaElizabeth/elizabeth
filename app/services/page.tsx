@@ -3,7 +3,7 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Link from "next/link";
-import { ArrowUpRight, HelpCircle, Layers, Award, Target, Settings, Eye } from "lucide-react";
+import { ArrowUpRight, HelpCircle, Layers, Award, Target } from "lucide-react";
 import { useState } from "react";
 
 const services = [
