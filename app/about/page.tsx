@@ -7,24 +7,34 @@ import { ArrowUpRight } from "lucide-react";
 
 const timelineEvents = [
   {
-    year: "2016 - 2018",
-    title: "The Editorial Roots",
-    description: "Began as an investigative journalist and content creator, learning the raw mechanics of narrative hook, public intrigue, and editorial standards.",
+    year: "Aug 2023 - Oct 2024",
+    title: "Jobberman Nigeria. Intership",
+    description: "Content creation.",
   },
   {
-    year: "2018 - 2020",
-    title: "Brand Strategist at Pentagram-Style Boutique",
-    description: "Advised high-growth tech startups and executive founders on aligning their visual design systems with clear, story-driven verbal strategy.",
+    year: "Sep 2024 - Aug 2025",
+    title: "Content Strategist - Shenke Cosmetics",
+    description: "Created engaging marke Created engaging marketing and social media copy for beauty products, Developed persuasive content that improved audience engagement and brand visibility, Maintained consistent brand voice across campaigns.",
   },
   {
-    year: "2020 - 2023",
-    title: "Content Systems Architect",
-    description: "Pioneered proprietary content amplification methods that enabled B2B leaders to establish LinkedIn dominance organically, without paid media.",
+    year: "Oct 2024 - Nov 2025",
+    title: "Content Writer - Cosmetology LTD. Freelance",
+    description: "Crafted compelling product descriptions, service pages, and promotional content tailored to the beauty and skincare audience.",
   },
   {
-    year: "2023 - Present",
-    title: "The Visibility Architect Studio",
-    description: "Operating a high-end advisory helping elite founders, venture capitalists, and coaches become category leaders through strategic authority development.",
+    year: "Sep 2025 - Dec 2025",
+    title: "Big Joe Solar Technology. Freelance Content Strategist",
+    description: "Wrote educational and promotional content on renewable energy solutions, Simplified technical concepts into engaging blog and social media content, Supported brand awareness through content creation and research",
+  },
+  {
+    year: "Sep 2024 - Present",
+    title: "Monipoint Nigeria. Business Relationship Manager",
+    description: "At Moniepoint Microfinance Bank, I help business owners start and use Moniepoint services.  I build strong relationships by supporting customers and solving their problems.  My goal is to help businesses grow while increasing Moniepoint’s usage.",
+  },
+  {
+    year: "Jul 2025 - Present",
+    title: "AIDLEARN ANALYTICS - Freelance Content Writer",
+    description: "As a volunteer at Aidlearn Analytics Institute, I contribute to the growth of the brand by: Writing compelling and strategic copy for marketing, promotions, and educational content.Supporting curriculum development by crafting syllabuses that align with learning goals and student needs. Assisting in class coordination through accurate attendance tracking and session organization.",
   },
 ];
 

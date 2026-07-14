@@ -96,13 +96,13 @@ const caseStudies = [
 const testimonials = [
   {
     quote: "Elizabeth doesn't just write copy; she extracts the soul of your business and presents it in a way that makes you impossible to ignore. Working with her is a transformation.",
-    author: "Marcus Chen",
-    role: "Managing Partner, Solis Ventures",
+    author: "Nwadi Osita",
+    role: "CEO of Shenke Cosmetics",
   },
   {
     quote: "Before working with Elizabeth, our brand felt scattered. She gave us a clear voice, a magnetic message, and a content blueprint that actually brings enterprise clients to our door.",
-    author: "Sarah Jenkins",
-    role: "CEO & Co-founder, Aether AI",
+    author: "Ogunmade Peter",
+    role: "Founder of Big Solar Technology",
   },
 ];
 
@@ -227,7 +227,7 @@ export default function Home() {
         </section>
 
         {/* CLIENT LOGOS SECTION */}
-        <section className="py-12 border-b border-[#EBEAE5] bg-[#FCFBF8]">
+        {/* <section className="py-12 border-b border-[#EBEAE5] bg-[#FCFBF8]">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="flex flex-col md:flex-row items-center justify-between gap-8">
               <span className="text-[10px] uppercase tracking-widest text-[#5F6368] font-semibold">
@@ -245,7 +245,7 @@ export default function Home() {
               </div>
             </div>
           </div>
-        </section>
+        </section> */}
 
         {/* TRUST SECTION / CREDIBILITY STATEMENTS */}
         <section className="py-24 md:py-32 border-b border-[#EBEAE5] bg-[#FCFBF8]">

@@ -95,7 +95,7 @@ export default function Footer() {
              
               <li>
                 <a
-                  href="https://medium.com"
+                  href="https://medium.com/@elizabethadefila"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 text-sm text-[#5F6368] hover:text-[#C46B48] transition-colors duration-300"
