@@ -83,7 +83,7 @@ export default function About() {
 
       <main className="flex-1">
         {/* HERO STORY SECTION */}
-        <section className="py-24 md:py-36 bg-[#FCFBF8]">
+        <section className="py-12 md:py-24 bg-[#FCFBF8]">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="max-w-4xl mx-auto">
               <span className="text-xs uppercase tracking-[0.2em] text-[#C46B48] font-semibold">
@@ -141,7 +141,7 @@ export default function About() {
         </section>
 
         {/* PERSONAL MANIFESTO */}
-        <section className="py-24 md:py-32 bg-[#F5F4F0] border-t border-b border-[#EBEAE5]">
+        <section className="py-12 md:py-24 bg-[#F5F4F0] border-t border-b border-[#EBEAE5]">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="max-w-3xl mx-auto">
               <span className="text-xs uppercase tracking-[0.2em] text-[#C46B48] font-semibold block text-center mb-12">
@@ -163,7 +163,7 @@ export default function About() {
         </section>
 
         {/* SKILLS AND EXPERTISE */}
-        <section className="py-24 md:py-32 bg-[#FCFBF8] border-b border-[#EBEAE5]">
+        <section className="py-12 md:py-24 bg-[#FCFBF8] border-b border-[#EBEAE5]">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="max-w-4xl mx-auto">
               <span className="text-xs uppercase tracking-[0.2em] text-[#C46B48] font-semibold block mb-12">
@@ -221,7 +221,7 @@ export default function About() {
         </section>
 
         {/* TIMELINE OF HER JOURNEY */}
-        <section className="py-24 md:py-32 bg-[#FCFBF8]">
+        <section className="py-12 md:py-24 bg-[#FCFBF8]">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="max-w-4xl mx-auto">
               <span className="text-xs uppercase tracking-[0.2em] text-[#C46B48] font-semibold block mb-12">
@@ -251,7 +251,7 @@ export default function About() {
         </section>
 
         {/* CALL TO ACTION */}
-        <section className="py-24 bg-[#111111] text-[#FCFBF8]">
+        <section className="py-12 bg-[#111111] text-[#FCFBF8]">
           <div className="mx-auto max-w-7xl px-6 lg:px-8 text-center flex flex-col items-center gap-6">
             <h2 className="text-4xl md:text-5xl font-serif text-[#FCFBF8] max-w-2xl leading-snug">
               Work with the architect who designs how leaders speak.

@@ -116,7 +116,7 @@ export default function Home() {
 
       <main className="flex-1">
         {/* HERO SECTION */}
-        <section className="relative overflow-hidden py-24 md:py-36 border-b border-[#EBEAE5] bg-[#FCFBF8]">
+        <section className="relative overflow-hidden py-12 md:py-24 border-b border-[#EBEAE5] bg-[#FCFBF8]">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
               
@@ -248,7 +248,7 @@ export default function Home() {
         </section> */}
 
         {/* TRUST SECTION / CREDIBILITY STATEMENTS */}
-        <section className="py-24 md:py-32 border-b border-[#EBEAE5] bg-[#FCFBF8]">
+        <section className="py-12 md:py-24 border-b border-[#EBEAE5] bg-[#FCFBF8]">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="max-w-3xl mb-16">
               <span className="text-xs uppercase tracking-[0.2em] text-[#C46B48] font-semibold">
@@ -301,7 +301,7 @@ export default function Home() {
         </section>
 
         {/* SIGNATURE FRAMEWORK: THE VISIBILITY BLUEPRINT™ */}
-        <section className="py-24 md:py-32 border-b border-[#EBEAE5] bg-[#F5F4F0]">
+        <section className="py-12 md:py-24 border-b border-[#EBEAE5] bg-[#F5F4F0]">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
               <div>
@@ -359,7 +359,7 @@ export default function Home() {
         </section>
 
         {/* FEATURED WORK / CASE STUDIES */}
-        <section className="py-24 md:py-32 border-b border-[#EBEAE5] bg-[#FCFBF8]">
+        <section className="py-12 md:py-24 border-b border-[#EBEAE5] bg-[#FCFBF8]">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
               <div>
@@ -437,7 +437,7 @@ export default function Home() {
         </section>
 
         {/* TESTIMONIALS SECTION */}
-        <section className="py-24 md:py-32 border-b border-[#EBEAE5] bg-[#F5F4F0]">
+        <section className="py-12 md:py-24 border-b border-[#EBEAE5] bg-[#F5F4F0]">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="max-w-3xl mx-auto flex flex-col items-center text-center">
               <span className="text-xs uppercase tracking-[0.2em] text-[#C46B48] font-semibold mb-8">
@@ -476,7 +476,7 @@ export default function Home() {
         </section>
 
         {/* CALL TO ACTION */}
-        <section className="py-24 md:py-36 bg-[#111111] text-[#FCFBF8]">
+        <section className="py-12 md:py-24 bg-[#111111] text-[#FCFBF8]">
           <div className="mx-auto max-w-7xl px-6 lg:px-8 text-center flex flex-col items-center gap-8">
             <span className="text-xs uppercase tracking-[0.25em] text-[#C8A45C] font-semibold">
               Begin Your Narrative Shift

@@ -63,7 +63,52 @@ const services = [
       "Video Walkthrough of Audit Findings"
     ],
     outcome: "A clear roadmap showing exactly what copy to rewrite, what content to retire, and where to double-down on strategic messaging."
-  }
+  },
+  {
+  id: "newsletter-writing",
+  title: "Newsletter Writing",
+  subtitle: "Stay top-of-mind with strategic, value-driven emails.",
+  problem: "Most newsletters either sound promotional or are sent inconsistently, causing subscribers to disengage and forget your brand.",
+  approach: "Crafting engaging newsletters with clear messaging, storytelling, and consistent publishing rhythms that nurture trust and encourage action.",
+  deliverables: [
+    "Monthly Newsletter Content",
+    "Email Content Calendar",
+    "Subject Line Optimization",
+    "Call-to-Action Strategy",
+    "Audience Engagement Framework"
+  ],
+  outcome: "An email newsletter your audience actually looks forward to, building stronger relationships, increasing engagement, and generating repeat opportunities."
+},
+{
+  id: "blog-writing",
+  title: "Blog Writing",
+  subtitle: "SEO-friendly articles that build authority and attract ideal clients.",
+  problem: "Publishing random blog posts without strategy rarely improves search rankings or positions you as an industry expert.",
+  approach: "Writing research-backed, SEO-optimized articles aligned with your audience's questions and business goals, creating a growing library of evergreen content.",
+  deliverables: [
+    "SEO Blog Articles",
+    "Keyword & Topic Research",
+    "Content Briefs",
+    "Internal Linking Strategy",
+    "Meta Titles & Descriptions"
+  ],
+  outcome: "A consistent stream of high-value content that improves search visibility, establishes authority, and attracts qualified organic traffic."
+},
+{
+  id: "client-attraction-systems",
+  title: "Client Attraction Systems",
+  subtitle: "Turn visibility into predictable client inquiries.",
+  problem: "Many businesses create content consistently but lack a system that converts attention into qualified leads and booked conversations.",
+  approach: "Designing a strategic client journey that connects content, lead magnets, email nurturing, and conversion-focused touchpoints into one seamless system.",
+  deliverables: [
+    "Lead Generation Funnel",
+    "Lead Magnet Strategy",
+    "Landing Page Messaging",
+    "Email Nurture Sequence",
+    "Conversion Journey Blueprint"
+  ],
+  outcome: "A repeatable client acquisition system that transforms audience attention into consistent inquiries, qualified leads, and long-term business growth."
+},
 ];
 
 export default function Services() {

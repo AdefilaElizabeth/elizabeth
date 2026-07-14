@@ -19,6 +19,15 @@ const caseStudies = [
     creativeDirection: "Energetic, youthful, and highly informal tone. Using local campus slangs and referencing shared student pain points (e.g., long cafeteria lines and late-night study sessions).",
     messaging: "From 'Get food delivered fast' to 'Skip the long queues at sub-dome. ChopSwift delivers hot meals to your hostel in minutes.'",
     execution: "Created a 7-day pre-launch sprint calendar. Developed 3 organic ad copies optimized for WhatsApp status and campus forums, mapped out a strict ₦5,000 budget breakdown for minimal print materials, and launched a zero-cost offline peer referral tactic.",
+
+    skills: [
+      "Campaign Strategy",
+      "Copywriting",
+      "Budget Planning",
+      "Content Calendar",
+      "Growth Marketing",
+    ],
+
     results: {
       metrics: [
         { label: "Organic Downloads", value: "100+" },
@@ -46,6 +55,14 @@ const caseStudies = [
     creativeDirection: "Visually clean, bright, relatable, and human. Emphasizing memes, step-by-step carousel guides, and interactive Q&As.",
     messaging: "From 'Start saving today' to 'How to save for that concert ticket without surviving on garri for the rest of the month.'",
     execution: "Drafted 7 multi-platform posts tailored for Instagram and Twitter, complete with platform-specific formatting, hashtags, and call-to-actions specifically optimized to drive app store clicks.",
+
+    skills: [
+      "Brand Voice",
+      "Content Strategy",
+      "Social Media Writing",
+      "CTA Writing",
+      "Content Calendar",
+    ],
     results: {
       metrics: [
         { label: "Weekly Reach", value: "+180%" },
@@ -73,6 +90,15 @@ const caseStudies = [
     creativeDirection: "Bold, direct, and slightly provocative headlines that disrupt user scroll patterns and create instant cognitive interest.",
     messaging: "From 'Buy tech gadgets online' to '5 things Nigerian students waste money on (and the 1 device that actually pays for itself).'",
     execution: "Drafted 10 platform-tailored copywriting hooks, with suggestions for visual pairing (text-on-screen overlay, fast-cuts, or static graphic) to ensure cohesive execution.",
+
+
+    skills: [
+      "Hook Writing",
+      "Copywriting",
+      "Platform Strategy",
+      "Consumer Psychology",
+      "Growth Marketing",
+    ],
     results: {
       metrics: [
         { label: "Click-Through Rate", value: "4.2%" },
@@ -87,7 +113,55 @@ const caseStudies = [
       after: "Highly engaging, psychologically optimized hook lines that drove users to pause, read, and click through to the store."
     },
     lessons: "The hook is 80% of the battle. If you don't win the first 2 seconds, the quality of your product or offer doesn't matter."
-  }
+  },
+  {
+  id: "talentbridge-ai",
+  client: "TalentBridge AI",
+  tag: "Digital Marketing Strategy & Market Entry Campaign",
+  title: "TalentBridge AI 90-Day Market Entry Campaign: Launching an AI hiring platform across three African markets.",
+
+  overview: "TalentBridge AI is an AI-powered job marketplace expanding from Nigeria into Ghana, Kenya, and South Africa simultaneously. I was engaged as the Digital Marketing Agency of Record to architect and execute a complete 90-day market entry campaign.",
+
+  challenge: "The company needed a unified go-to-market strategy capable of launching across multiple countries while maintaining consistent brand positioning, localized messaging, measurable campaign objectives, and an integrated acquisition system for both talents and employers.",
+
+  research: "Conducted a comprehensive SWOT analysis, developed six detailed buyer personas, evaluated regional market opportunities, and established measurable SMART campaign goals supported by a KPI dashboard and country-specific positioning framework.",
+
+  strategy: "Designed a four-phase 90-day market entry system combining market research, content marketing, paid media, email automation, analytics, and cross-channel integration into one cohesive acquisition strategy.",
+
+  creativeDirection: "Created a scalable campaign framework with localized messaging, educational content, conversion-focused advertising, and consistent brand positioning tailored for each target market.",
+
+  messaging: "Developed market-specific positioning frameworks and taglines alongside educational content across TOFU, MOFU, and BOFU funnel stages to attract both job seekers and employers.",
+
+  execution: "Executed four campaign phases including market research, editorial planning, content production, paid media strategy across Meta, Google, and LinkedIn, landing page planning, email automation, analytics dashboard creation, reporting systems, and channel integration.",
+
+  skills: [
+    "Campaign Strategy",
+    "Paid Media",
+    "Email Marketing",
+    "Content Strategy",
+    "Copywriting",
+    "Audience Research",
+    "Analytics",
+    "Brand Positioning"
+  ],
+
+  results: {
+    metrics: [
+      { label: "Campaign Duration", value: "90 Days" },
+      { label: "Campaign Budget", value: "₦3,000,000" },
+      { label: "Talent Acquisition Goal", value: "10,000" },
+      { label: "Employer Acquisition Goal", value: "500" }
+    ],
+    statement: "Delivered a presentation-ready market entry campaign with documented strategy, justified budget allocation, integrated acquisition channels, and measurable performance systems across three African markets."
+  },
+
+  beforeAfter: {
+    before: "TalentBridge AI required a structured, scalable launch strategy capable of supporting expansion into multiple African markets with aligned messaging and measurable marketing systems.",
+    after: "A fully documented 90-day go-to-market campaign integrating strategy, content, paid media, email marketing, analytics, and reporting into one coordinated growth engine."
+  },
+
+  lessons: "Successful market expansion depends on aligning research, positioning, content, paid media, automation, and analytics into a single integrated marketing system rather than treating each channel independently."
+}
 ];
 
 export default function Work() {
@@ -184,6 +258,28 @@ export default function Work() {
                       <p className="text-xs text-[#5F6368] leading-relaxed italic">
                         "{study.results.statement}"
                       </p>
+                      {study.skills && (
+  <>
+    <div className="h-[1px] w-full bg-[#EBEAE5] my-6" />
+
+    <div>
+      <h4 className="text-xs uppercase tracking-widest text-[#111111] font-semibold mb-4">
+        Skills Demonstrated
+      </h4>
+
+      <div className="flex flex-wrap gap-2">
+        {study.skills.map((skill) => (
+          <span
+            key={skill}
+            className="px-3 py-1 text-[10px] uppercase tracking-wider border border-[#D8D5CE] bg-white text-[#5F6368]"
+          >
+            {skill}
+          </span>
+        ))}
+      </div>
+    </div>
+  </>
+)}
                     </div>
                   </div>
 
