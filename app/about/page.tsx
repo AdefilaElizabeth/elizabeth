@@ -1,0 +1,178 @@
+"use client";
+
+import Link from "next/link";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+import { ArrowUpRight } from "lucide-react";
+
+const timelineEvents = [
+  {
+    year: "2016 - 2018",
+    title: "The Editorial Roots",
+    description: "Began as an investigative journalist and content creator, learning the raw mechanics of narrative hook, public intrigue, and editorial standards.",
+  },
+  {
+    year: "2018 - 2020",
+    title: "Brand Strategist at Pentagram-Style Boutique",
+    description: "Advised high-growth tech startups and executive founders on aligning their visual design systems with clear, story-driven verbal strategy.",
+  },
+  {
+    year: "2020 - 2023",
+    title: "Content Systems Architect",
+    description: "Pioneered proprietary content amplification methods that enabled B2B leaders to establish LinkedIn dominance organically, without paid media.",
+  },
+  {
+    year: "2023 - Present",
+    title: "The Visibility Architect Studio",
+    description: "Operating a high-end advisory helping elite founders, venture capitalists, and coaches become category leaders through strategic authority development.",
+  },
+];
+
+const manifestoStatements = [
+  "I believe stories outperform sales pitches.",
+  "I believe clarity creates confidence.",
+  "I believe visibility should feel authentic, not manufactured.",
+  "I believe people don't connect with abstract corporate entities; they connect with people.",
+  "I believe content should build trust before asking for attention.",
+];
+
+export default function About() {
+  return (
+    <>
+      <Navbar />
+
+      <main className="flex-1">
+        {/* HERO STORY SECTION */}
+        <section className="py-24 md:py-36 bg-[#FCFBF8]">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="max-w-4xl mx-auto">
+              <span className="text-xs uppercase tracking-[0.2em] text-[#C46B48] font-semibold">
+                The Narrative Origin
+              </span>
+              <h1 className="text-5xl md:text-7xl font-serif text-[#111111] mt-6 mb-12 leading-[1.1]">
+                Every memorable brand begins with a memorable story.
+              </h1>
+              
+              <div className="h-[1px] w-full bg-[#EBEAE5] mb-12" />
+              
+              <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
+                <div className="md:col-span-8 flex flex-col gap-6 text-base text-[#5F6368] font-light leading-relaxed font-sans">
+                  <p>
+                    We live in an era of hyper-commoditization. Traditional sales tactics are met with skepticism, and algorithmic hacks expire in a matter of weeks. In this landscape, true visibility isn't about shouting louder; it's about being heard clearly.
+                  </p>
+                  <p>
+                    As <strong>The Visibility Architect</strong>, I operate at the intersection of brand strategy, narrative design, and executive communication. I've spent the last decade studying why some voices command rooms while others fade into corporate background noise.
+                  </p>
+                  
+                  {/* Pull Quote */}
+                  <blockquote className="my-8 border-l-2 border-[#C46B48] pl-6 font-serif text-xl italic text-[#111111]">
+                    "Visibility is not the prize of the loudest; it is the natural consequence of the clearest."
+                  </blockquote>
+
+                  <p>
+                    Many believe that posting frequently on social media is the recipe for brand building. I disagree. Social spamming erodes trust. What builds trust is strategic authority—a carefully designed system of thought leadership that turns your hard-won insights into high-value intellectual assets.
+                  </p>
+                  <p>
+                    Whether advising venture partners seeking to attract elite deal flow, or enterprise executives carving out their next pivot, my framework is simple: excavate the unique human story, structure it into a scalable content architecture, and communicate it with absolute authority.
+                  </p>
+                </div>
+                
+                {/* Secondary Info Column */}
+                <div className="md:col-span-4 flex flex-col gap-8 bg-[#F5F4F0] p-8 border border-[#EBEAE5]">
+                  <div>
+                    <span className="text-[10px] uppercase tracking-widest text-[#5F6368] block mb-2 font-semibold">Focus Areas</span>
+                    <ul className="text-xs flex flex-col gap-2 text-[#111111] font-medium">
+                      <li>&bull; Executive positioning</li>
+                      <li>&bull; Narrative design & copywriting</li>
+                      <li>&bull; Content distribution systems</li>
+                      <li>&bull; Founder personal branding</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <span className="text-[10px] uppercase tracking-widest text-[#5F6368] block mb-2 font-semibold">Design Philosophy</span>
+                    <p className="text-xs text-[#5F6368] leading-relaxed">
+                      Deep editorial styling, classic layout principles, heavy focus on semantic value, avoiding algorithmic templates.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* PERSONAL MANIFESTO */}
+        <section className="py-24 md:py-32 bg-[#F5F4F0] border-t border-b border-[#EBEAE5]">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="max-w-3xl mx-auto">
+              <span className="text-xs uppercase tracking-[0.2em] text-[#C46B48] font-semibold block text-center mb-12">
+                Our Manifesto
+              </span>
+              
+              <div className="flex flex-col gap-12">
+                {manifestoStatements.map((statement, idx) => (
+                  <div key={idx} className="flex gap-6 items-start">
+                    <span className="font-serif text-lg text-[#C8A45C] italic shrink-0 pt-0.5">I believe</span>
+                    <h3 className="font-serif text-2xl md:text-3xl text-[#111111] leading-snug">
+                      {statement.replace("I believe ", "")}
+                    </h3>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* TIMELINE OF HER JOURNEY */}
+        <section className="py-24 md:py-32 bg-[#FCFBF8]">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="max-w-4xl mx-auto">
+              <span className="text-xs uppercase tracking-[0.2em] text-[#C46B48] font-semibold block mb-12">
+                The Journey Architecture
+              </span>
+              
+              <div className="flex flex-col gap-12 border-l border-[#EBEAE5] pl-6 md:pl-10">
+                {timelineEvents.map((event) => (
+                  <div key={event.title} className="relative group">
+                    {/* Circle marker on line */}
+                    <div className="absolute -left-[31px] md:-left-[47px] top-1.5 size-2 bg-[#C46B48] rounded-full group-hover:scale-125 transition-transform duration-300" />
+                    
+                    <span className="text-xs font-mono text-[#C8A45C] tracking-widest block mb-2">
+                      {event.year}
+                    </span>
+                    <h3 className="font-serif text-xl text-[#111111] mb-2">
+                      {event.title}
+                    </h3>
+                    <p className="text-sm text-[#5F6368] font-light leading-relaxed max-w-2xl font-sans">
+                      {event.description}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* CALL TO ACTION */}
+        <section className="py-24 bg-[#111111] text-[#FCFBF8]">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8 text-center flex flex-col items-center gap-6">
+            <h2 className="text-4xl md:text-5xl font-serif text-[#FCFBF8] max-w-2xl leading-snug">
+              Work with the architect who designs how leaders speak.
+            </h2>
+            <p className="text-xs uppercase tracking-widest text-[#C8A45C] mt-2 font-semibold">
+              limited advisorship availability per quarter
+            </p>
+            <Link
+              href="/contact"
+              className="inline-flex items-center gap-1.5 px-8 py-4 bg-[#C46B48] text-xs uppercase tracking-widest text-[#FCFBF8] hover:bg-[#C8A45C] transition-colors mt-6 font-medium"
+            >
+              Book Discovery Call
+              <ArrowUpRight className="size-4" />
+            </Link>
+          </div>
+        </section>
+      </main>
+
+      <Footer />
+    </>
+  );
+}
