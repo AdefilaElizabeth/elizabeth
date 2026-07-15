@@ -72,7 +72,7 @@ export default function Navbar() {
           {/* Book Discovery Call */}
           <div className="hidden md:flex items-center">
             <Link
-              href="/contact?type=call"
+              href="/work-with-elizabeth"
               className="inline-flex items-center gap-1.5 px-4 py-2 border border-[#111111] text-xs uppercase tracking-widest text-[#111111] hover:bg-[#111111] hover:text-[#FCFBF8] transition-all duration-300 rounded-none font-medium"
             >
               Book Discovery Call
@@ -112,7 +112,7 @@ export default function Navbar() {
             })}
           </nav>
           <Link
-            href="/contact?type=call"
+            href="/work-with-elizabeth"
             onClick={() => setIsOpen(false)}
             className="w-full text-center px-4 py-3 bg-[#111111] text-xs uppercase tracking-widest text-[#FCFBF8] hover:bg-[#C46B48] transition-colors duration-300 rounded-none font-medium"
           >

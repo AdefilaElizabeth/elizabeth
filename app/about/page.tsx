@@ -260,7 +260,7 @@ export default function About() {
               limited advisorship availability per quarter
             </p>
             <Link
-              href="/contact"
+              href="/work-with-elizabeth"
               className="inline-flex items-center gap-1.5 px-8 py-4 bg-[#C46B48] text-xs uppercase tracking-widest text-[#FCFBF8] hover:bg-[#C8A45C] transition-colors mt-6 font-medium"
             >
               Book Discovery Call

@@ -135,7 +135,7 @@ export default function Home() {
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto mt-2">
                   <Link
-                    href="/contact"
+                    href="/work-with-elizabeth"
                     className="inline-flex items-center justify-center px-8 py-4 bg-[#111111] text-xs uppercase tracking-widest text-[#FCFBF8] hover:bg-[#C46B48] transition-colors duration-300 font-medium"
                   >
                     Work With Me
