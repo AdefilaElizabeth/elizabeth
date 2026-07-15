@@ -1,6 +1,7 @@
 import { Resend } from "resend";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
+const senderEmail = process.env.SENDER_EMAIL || "onboarding@resend.dev";
 
 interface ClientEmailData {
   to: string;
@@ -138,7 +139,7 @@ export async function sendClientConfirmationEmail(data: ClientEmailData) {
   `.trim();
 
   return resend.emails.send({
-    from: "Elizabeth Adefila <hello@elizabethadefila.com>",
+    from: senderEmail,
     to,
     subject: `You're booked with Elizabeth Adefila 🎉 — ${bookingReference}`,
     html,
@@ -239,7 +240,7 @@ export async function sendAdminNotificationEmail(data: AdminEmailData) {
   `.trim();
 
   return resend.emails.send({
-    from: "Elizabeth Adefila <hello@elizabethadefila.com>",
+    from: senderEmail,
     to: adminEmail,
     subject: `📋 New Booking Application — ${clientName} · ${serviceName} [${bookingReference}]`,
     html,
