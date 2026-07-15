@@ -156,7 +156,7 @@ export default function Services() {
                       <p className="text-sm text-[#5F6368] italic mt-1 font-sans">{service.subtitle}</p>
                     </div>
                     <Link
-                      href={`/contact?service=${service.id}`}
+                      href={`/work-with-elizabeth?service=${service.id}`}
                       className="inline-flex items-center gap-1.5 px-4 py-2 border border-[#111111] text-xs uppercase tracking-widest text-[#111111] hover:bg-[#111111] hover:text-[#FCFBF8] transition-colors rounded-none font-medium self-start"
                     >
                       Inquire
@@ -220,7 +220,7 @@ export default function Services() {
               Ready to construct a strategy tailored to your business goals?
             </h2>
             <Link
-              href="/contact"
+              href="/work-with-elizabeth"
               className="inline-flex items-center gap-1.5 px-8 py-4 bg-[#C46B48] text-xs uppercase tracking-widest text-[#FCFBF8] hover:bg-[#C8A45C] transition-colors mt-6 font-medium"
             >
               Request Advisory Proposal

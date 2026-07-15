@@ -1,0 +1,67 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client"
+  output   = "../lib/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Service {
+  id           String        @id @default(uuid())
+  title        String
+  slug         String        @unique
+  duration     Int           // in minutes
+  description  String
+  price        Float?        // Nullable if free/not specified
+  isActive     Boolean       @default(true)
+  applications Application[]
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+}
+
+model Application {
+  id                String          @id @default(uuid())
+  fullName          String
+  email             String
+  company           String?
+  website           String?
+  industry          String?
+  country           String?
+  biggestChallenge  String
+  businessGoals     String
+  additionalNotes   String?
+  selectedServiceId String
+  selectedService   Service         @relation(fields: [selectedServiceId], references: [id])
+  bookingReference  String          @unique
+  status            String          @default("PENDING") // PENDING, BOOKED, REJECTED, COMPLETED
+  createdAt         DateTime        @default(now())
+  updatedAt         DateTime        @updatedAt
+  bookingSession    BookingSession?
+}
+
+model BookingSession {
+  id            String      @id @default(uuid())
+  applicationId String      @unique
+  application   Application @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+  calBookingId  String?     // Cal.com booking ID after webhook or success redirect
+  status        String      @default("PENDING") // PENDING, CONFIRMED, CANCELLED, RESCHEDULED
+  meetingDate   DateTime?
+  meetingTime   String?     // e.g. "14:00"
+  timezone      String?
+  createdAt     DateTime    @default(now())
+  updatedAt     DateTime    @updatedAt
+}
+
+model EmailLog {
+  id        String   @id @default(uuid())
+  to        String
+  subject   String
+  type      String   // CLIENT_CONFIRMATION, ADMIN_NOTIFICATION
+  status    String   // SENT, FAILED
+  error     String?
+  createdAt DateTime @default(now())
+}

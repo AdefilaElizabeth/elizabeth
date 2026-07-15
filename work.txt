@@ -53,3 +53,108 @@ const caseStudies = [
     lessons: "Always speak to the person who signs the check, not just the developer who writes the code. Translate technical capability into business security."
   }
 ];
+
+const services = [
+  {
+    id: "positioning",
+    title: "Brand Positioning & Messaging House",
+    subtitle: "Define your market category-of-one positioning.",
+    problem: "Founders frequently struggle to articulate their value succinctly, leading to generic market messaging that dilutes premium pricing power.",
+    approach: "A thorough competitive audit and executive positioning session to establish your core narrative values, brand differentiators, and target client personas.",
+    deliverables: [
+      "Bespoke Messaging Framework Document",
+      "Category-of-One Core Value Proposition",
+      "Unified Elevator Pitch & Founder Story Arc",
+      "Competitive Position Playbook"
+    ],
+    outcome: "Immediate clarity on marketing copy, allowing you to consistently command premium pricing and confidently reject bad-fit clients."
+  },
+  {
+    id: "linkedin",
+    title: "LinkedIn Personal Branding & Thought Leadership",
+    subtitle: "Establish an authentic executive voice that drives lead flow.",
+    problem: "Traditional executive posting sounds robotic, corporate, and fails to drive actual business value or relationship conversion.",
+    approach: "Developing signature thought pillars based on your expertise, drafting premium insights, and setting up distribution habits that target decision-makers.",
+    deliverables: [
+      "Personal Positioning Audit",
+      "LinkedIn Profile Optimization (Full Rewrite)",
+      "4 Signature Content Pillars",
+      "12 High-Value Written Posts per Month",
+      "Comment Strategy & Networking Guide"
+    ],
+    outcome: "Consistent, authority-driven digital footprint placing you in front of founders, investors, and potential partners daily."
+  },
+  {
+    id: "content-strategy",
+    title: "Content Strategy & Editorial Systems",
+    subtitle: "Build scalable long-form assets and newsletters.",
+    problem: "Creating content ad-hoc leads to burnout, inconsistent messaging, and zero measurable brand trust build-up over time.",
+    approach: "Architecting a repeatable, structured editorial schedule mapping high-quality long-form articles, newsletters, and micro-content.",
+    deliverables: [
+      "6-Month Editorial Calendar",
+      "Newsletter Structure & Templates",
+      "SEO Target Map & Long-Form Outline Systems",
+      "Repurposing Playbook (Long-form to Social)"
+    ],
+    outcome: "A self-sustaining content engine that builds long-term organic authority and educates your prospects before they book a call."
+  },
+  {
+    id: "content-audit",
+    title: "The Content & Authority Audit",
+    subtitle: "A comprehensive review of your active brand narrative.",
+    problem: "Wasting time and capital on marketing materials without knowing which assets actually build trust and which are turning prospects away.",
+    approach: "A deep qualitative review of your website, newsletters, social channels, and public decks to locate messaging inconsistencies and opportunities.",
+    deliverables: [
+      "Audit Scorecard & Analysis Document",
+      "3 Immediate Quick-Wins Recommendation",
+      "Voice & Tone Calibration Report",
+      "Video Walkthrough of Audit Findings"
+    ],
+    outcome: "A clear roadmap showing exactly what copy to rewrite, what content to retire, and where to double-down on strategic messaging."
+  },
+  {
+  id: "newsletter-writing",
+  title: "Newsletter Writing",
+  subtitle: "Stay top-of-mind with strategic, value-driven emails.",
+  problem: "Most newsletters either sound promotional or are sent inconsistently, causing subscribers to disengage and forget your brand.",
+  approach: "Crafting engaging newsletters with clear messaging, storytelling, and consistent publishing rhythms that nurture trust and encourage action.",
+  deliverables: [
+    "Monthly Newsletter Content",
+    "Email Content Calendar",
+    "Subject Line Optimization",
+    "Call-to-Action Strategy",
+    "Audience Engagement Framework"
+  ],
+  outcome: "An email newsletter your audience actually looks forward to, building stronger relationships, increasing engagement, and generating repeat opportunities."
+},
+{
+  id: "blog-writing",
+  title: "Blog Writing",
+  subtitle: "SEO-friendly articles that build authority and attract ideal clients.",
+  problem: "Publishing random blog posts without strategy rarely improves search rankings or positions you as an industry expert.",
+  approach: "Writing research-backed, SEO-optimized articles aligned with your audience's questions and business goals, creating a growing library of evergreen content.",
+  deliverables: [
+    "SEO Blog Articles",
+    "Keyword & Topic Research",
+    "Content Briefs",
+    "Internal Linking Strategy",
+    "Meta Titles & Descriptions"
+  ],
+  outcome: "A consistent stream of high-value content that improves search visibility, establishes authority, and attracts qualified organic traffic."
+},
+{
+  id: "client-attraction-systems",
+  title: "Client Attraction Systems",
+  subtitle: "Turn visibility into predictable client inquiries.",
+  problem: "Many businesses create content consistently but lack a system that converts attention into qualified leads and booked conversations.",
+  approach: "Designing a strategic client journey that connects content, lead magnets, email nurturing, and conversion-focused touchpoints into one seamless system.",
+  deliverables: [
+    "Lead Generation Funnel",
+    "Lead Magnet Strategy",
+    "Landing Page Messaging",
+    "Email Nurture Sequence",
+    "Conversion Journey Blueprint"
+  ],
+  outcome: "A repeatable client acquisition system that transforms audience attention into consistent inquiries, qualified leads, and long-term business growth."
+},
+];
