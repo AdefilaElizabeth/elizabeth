@@ -190,25 +190,26 @@ export default function Work() {
         </section>
 
         {/* WORK TABS */}
-        <section className="py-8 bg-[#FCFBF8] border-t border-b border-[#EBEAE5]">
-          <div className="mx-auto max-w-7xl px-6 lg:px-8">
-            <div className="flex gap-8">
-              {caseStudies.map((study) => (
-                <button
-                  key={study.id}
-                  onClick={() => setActiveStudy(study.id)}
-                  className={`text-xs uppercase tracking-widest py-3 border-b-2 font-medium transition-all ${
-                    activeStudy === study.id
-                      ? "border-[#C46B48] text-[#111111]"
-                      : "border-transparent text-[#5F6368] hover:text-[#111111]"
-                  }`}
-                >
-                  {study.client}
-                </button>
-              ))}
-            </div>
-          </div>
-        </section>
+       {/* WORK TABS */}
+<section className="py-8 bg-[#FCFBF8] border-t border-b border-[#EBEAE5]">
+  <div className="mx-auto max-w-7xl px-6 lg:px-8">
+    <div className="flex gap-8 overflow-x-auto whitespace-nowrap scrollbar-none pb-1 -mb-1">
+      {caseStudies.map((study) => (
+        <button
+          key={study.id}
+          onClick={() => setActiveStudy(study.id)}
+          className={`shrink-0 text-xs uppercase tracking-widest py-3 border-b-2 font-medium transition-all ${
+            activeStudy === study.id
+              ? "border-[#C46B48] text-[#111111]"
+              : "border-transparent text-[#5F6368] hover:text-[#111111]"
+          }`}
+        >
+          {study.client}
+        </button>
+      ))}
+    </div>
+  </div>
+</section>
 
         {/* ACTIVE CASE STUDY DETAIL */}
         <section className="py-16 md:py-24 bg-[#FCFBF8]">

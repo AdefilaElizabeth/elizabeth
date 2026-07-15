@@ -246,3 +246,87 @@ export async function sendAdminNotificationEmail(data: AdminEmailData) {
     html,
   });
 }
+
+interface ContactEmailData {
+  name: string;
+  email: string;
+  subject?: string;
+  message: string;
+  adminEmail: string;
+}
+
+export async function sendContactEmail(data: ContactEmailData) {
+  const { name, email, subject, message, adminEmail } = data;
+
+  const html = `
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>New Contact Form Submission</title>
+</head>
+<body style="margin:0;padding:0;background:#FCFBF8;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#FCFBF8;padding:40px 16px;">
+    <tr>
+      <td align="center">
+        <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background:#FFFFFF;border:1px solid #EBEAE5;">
+          
+          <!-- Header -->
+          <tr>
+            <td style="background:#111111;padding:32px 40px;">
+              <p style="margin:0;color:#C8A45C;font-size:10px;letter-spacing:4px;text-transform:uppercase;font-weight:600;">Contact Form Submission</p>
+              <h1 style="margin:8px 0 0;color:#FCFBF8;font-size:22px;font-weight:400;font-family:Georgia,serif;">New Message Received</h1>
+            </td>
+          </tr>
+
+          <!-- Body -->
+          <tr>
+            <td style="padding:40px;">
+              <p style="margin:0 0 16px;color:#111111;font-size:10px;letter-spacing:3px;text-transform:uppercase;font-weight:600;">Sender Details</p>
+              <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#F5F4F0;border:1px solid #EBEAE5;margin:0 0 32px;">
+                <tr><td style="padding:20px;">
+                  <table width="100%">
+                    <tr>
+                      <td style="padding:5px 0;border-bottom:1px solid #EBEAE5;"><span style="color:#5F6368;font-size:12px;width:120px;display:inline-block;">Name</span> <strong style="color:#111111;font-size:12px;">${name}</strong></td>
+                    </tr>
+                    <tr>
+                      <td style="padding:5px 0;border-bottom:1px solid #EBEAE5;"><span style="color:#5F6368;font-size:12px;width:120px;display:inline-block;">Email</span> <strong style="color:#111111;font-size:12px;">${email}</strong></td>
+                    </tr>
+                    <tr><td style="padding:5px 0;border-bottom:1px solid #EBEAE5;"><span style="color:#5F6368;font-size:12px;width:120px;display:inline-block;">Subject</span> <strong style="color:#111111;font-size:12px;">${subject}</strong></td></tr>
+                  </table>
+                </td></tr>
+              </table>
+
+              <p style="margin:0 0 16px;color:#111111;font-size:10px;letter-spacing:3px;text-transform:uppercase;font-weight:600;">Message</p>
+              <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#F5F4F0;border:1px solid #EBEAE5;">
+                <tr><td style="padding:20px;">
+                  <p style="margin:0;color:#111111;font-size:14px;line-height:1.6;white-space:pre-wrap;">${message}</p>
+                </td></tr>
+              </table>
+
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="background:#F5F4F0;border-top:1px solid #EBEAE5;padding:20px 40px;text-align:center;">
+              <p style="margin:0;color:#5F6368;font-size:11px;">Elizabeth Adefila · Contact Notification · ${new Date().toUTCString()}</p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
+  `.trim();
+
+  return resend.emails.send({
+    from: senderEmail,
+    to: adminEmail,
+    replyTo: email,
+    subject: `✉️ New Contact Message from ${name}`,
+    html,
+  });
+}
+
