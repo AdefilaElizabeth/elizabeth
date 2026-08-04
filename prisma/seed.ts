@@ -1,11 +1,10 @@
 import { PrismaClient } from "../lib/generated/prisma/client";
-import { PrismaBetterSqlite3 } from "@prisma/adapter-better-sqlite3";
-import path from "path";
+import { PrismaPg } from "@prisma/adapter-pg";
 
-// Prisma 7 sqlite adapter expects a configuration object with a url parameter
-const dbUrl = "file:" + path.resolve(__dirname, "../dev.db");
-const adapter = new PrismaBetterSqlite3({
-  url: dbUrl,
+const adapter = new PrismaPg({
+  connectionString:
+    process.env.DATABASE_URL ||
+    "postgresql://postgres:postgres@localhost:5432/elizabeth",
 });
 const prisma = new PrismaClient({ adapter });
 

@@ -1,6 +1,5 @@
 import { PrismaClient } from "./generated/prisma/client";
-import { PrismaBetterSqlite3 } from "@prisma/adapter-better-sqlite3";
-import path from "path";
+import { PrismaPg } from "@prisma/adapter-pg";
 
 declare global {
   var prisma: PrismaClient | undefined;
@@ -8,27 +7,22 @@ declare global {
 
 let prisma: PrismaClient;
 
-const getDatabaseUrl = () => {
-  const dbUrl = process.env.DATABASE_URL || "file:./dev.db";
-  if (dbUrl.startsWith("file:")) {
-    const relativePath = dbUrl.replace("file:", "");
-    // Resolve relative to project root
-    return "file:" + path.resolve(process.cwd(), relativePath);
-  }
-  return dbUrl;
+const getConnectionString = () => {
+  return (
+    process.env.DATABASE_URL ||
+    "postgresql://postgres:postgres@localhost:5432/elizabeth"
+  );
 };
 
 if (process.env.NODE_ENV === "production") {
-  const dbUrl = getDatabaseUrl();
-  const adapter = new PrismaBetterSqlite3({
-    url: dbUrl,
+  const adapter = new PrismaPg({
+    connectionString: getConnectionString(),
   });
   prisma = new PrismaClient({ adapter });
 } else {
   if (!global.prisma) {
-    const dbUrl = getDatabaseUrl();
-    const adapter = new PrismaBetterSqlite3({
-      url: dbUrl,
+    const adapter = new PrismaPg({
+      connectionString: getConnectionString(),
     });
     global.prisma = new PrismaClient({ adapter });
   }
