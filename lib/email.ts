@@ -1,7 +1,10 @@
-import { Resend } from "resend";
+import { BrevoClient } from "@getbrevo/brevo";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-const senderEmail = process.env.SENDER_EMAIL || "onboarding@resend.dev";
+const brevo = new BrevoClient({ apiKey: process.env.BREVO_API_KEY || "" });
+const sender = {
+  email: process.env.SENDER_EMAIL || "",
+  name: process.env.SENDER_NAME || "Elizabeth Adefila",
+};
 
 interface ClientEmailData {
   to: string;
@@ -138,11 +141,11 @@ export async function sendClientConfirmationEmail(data: ClientEmailData) {
 </html>
   `.trim();
 
-  return resend.emails.send({
-    from: senderEmail,
-    to,
+  return brevo.transactionalEmails.sendTransacEmail({
+    sender,
+    to: [{ email: to }],
     subject: `You're booked with Elizabeth Adefila 🎉 — ${bookingReference}`,
-    html,
+    htmlContent: html,
   });
 }
 
@@ -239,11 +242,11 @@ export async function sendAdminNotificationEmail(data: AdminEmailData) {
 </html>
   `.trim();
 
-  return resend.emails.send({
-    from: senderEmail,
-    to: adminEmail,
+  return brevo.transactionalEmails.sendTransacEmail({
+    sender,
+    to: [{ email: adminEmail }],
     subject: `📋 New Booking Application — ${clientName} · ${serviceName} [${bookingReference}]`,
-    html,
+    htmlContent: html,
   });
 }
 
@@ -321,12 +324,12 @@ export async function sendContactEmail(data: ContactEmailData) {
 </html>
   `.trim();
 
-  return resend.emails.send({
-    from: senderEmail,
-    to: adminEmail,
-    replyTo: email,
+  return brevo.transactionalEmails.sendTransacEmail({
+    sender,
+    to: [{ email: adminEmail }],
+    replyTo: { email },
     subject: `✉️ New Contact Message from ${name}`,
-    html,
+    htmlContent: html,
   });
 }
 
