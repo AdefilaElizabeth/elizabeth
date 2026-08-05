@@ -68,7 +68,7 @@ export async function POST(request: NextRequest) {
       },
     });
 
-    // Send emails (non-blocking — don't fail the request if email fails)
+    // Send emails (await so they complete before the serverless function returns — never fail the request if email fails)
     const calUrl = process.env.CAL_BOOKING_URL ?? "https://cal.com";
     const appUrl = process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000";
     const adminEmail =
@@ -76,7 +76,7 @@ export async function POST(request: NextRequest) {
 
     const calBookingUrl = `${calUrl}?name=${encodeURIComponent(data.fullName)}&email=${encodeURIComponent(data.email)}&ref=${bookingReference}`;
 
-    Promise.allSettled([
+    await Promise.allSettled([
       sendClientConfirmationEmail({
         to: data.email,
         clientName: data.fullName,
